@@ -1,6 +1,6 @@
 {
-  "version": 98,
-  "notes": "Winner gets a fun chime, losers get the horn. Music for every game and action, plus a soft Home tune.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v98/Nook-for-Windows-v98.zip",
-  "sha256": "120f9cf4a319a01ac5f12b9a7b05a3383b30f9358e19028f0af55ef68e68857c"
+  "version": 99,
+  "notes": "One backup, always: a new pet keeps a single backup file now, and old dated ones get swept up.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v99/Nook-for-Windows-v99.zip",
+  "sha256": "003fdeb6250425d593a89afbbdf84d849537ac5df45dbf825d004e467a29de1a"
 }
