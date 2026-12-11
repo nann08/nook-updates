@@ -1,6 +1,6 @@
 {
-  "version": 100,
-  "notes": "A slimmer pet tab, matching depth on the black Nook, read dots that clear when clicked, clearer Gemini errors and plain-chat fallback, and new pet moods and milestones. Choose your future species, hatch as a Slime, and grow into your pick. The T-Rex keeps its full-body look.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v100/Nook-for-Windows-v100.zip",
-  "sha256": "13d3b56bac8d57ea2f27078208ee5f5dee00b37ba71a2897213c36340b65e25f"
+  "version": 101,
+  "notes": "Install v101 from the ZIP over your existing Nook installation. Earlier versions still use the old updater. v101 replaces it with a logged updater that checks whether Nook restarts and tries to bring the previous version back if startup fails. Includes all v100 changes.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v101/Nook-for-Windows-v101.zip",
+  "sha256": "3c991bf9a3b3abe9aa19bd929a7446de24337b5622619bd0cf115b68cf5a95ad"
 }
