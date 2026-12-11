@@ -1,6 +1,6 @@
 {
-  "version": 101,
-  "notes": "Install v101 from the ZIP over your existing Nook installation. Earlier versions still use the old updater. v101 replaces it with a logged updater that checks whether Nook restarts and tries to bring the previous version back if startup fails. Includes all v100 changes.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v101/Nook-for-Windows-v101.zip",
-  "sha256": "3c991bf9a3b3abe9aa19bd929a7446de24337b5622619bd0cf115b68cf5a95ad"
+  "version": 102,
+  "notes": "Home gets a Jingle Bells chiptune, with the same music and mute settings. The pet in the small tab follows the Home pose and care animations, and pulses amber when it needs attention. If you are on v100 or earlier, install from the ZIP over your existing install rather than using the old updater.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v102/Nook-for-Windows-v102.zip",
+  "sha256": "0fba7a058a7982b2d82408144572d3bbaea19c7321dc55a2df47157a80bdb88e"
 }
