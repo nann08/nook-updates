@@ -1,6 +1,6 @@
 {
-  "version": 102,
-  "notes": "Home gets a Jingle Bells chiptune, with the same music and mute settings. The pet in the small tab follows the Home pose and care animations, and pulses amber when it needs attention. If you are on v100 or earlier, install from the ZIP over your existing install rather than using the old updater.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v102/Nook-for-Windows-v102.zip",
-  "sha256": "0fba7a058a7982b2d82408144572d3bbaea19c7321dc55a2df47157a80bdb88e"
+  "version": 104,
+  "notes": "Nintendo 3DS inside Nook: one expand, then the real screens fade in. The Windows engine is included. Netflix has a tiny pop-out and dock arrow.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v104/Nook-for-Windows-v104.zip",
+  "sha256": "9c6838977e931191d3379454f432861bc72725e0f7fce24108427321319556c3"
 }
