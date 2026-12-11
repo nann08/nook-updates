@@ -1,6 +1,6 @@
 {
-  "version": 104,
-  "notes": "Nintendo 3DS inside Nook: one expand, then the real screens fade in. The Windows engine is included. Netflix has a tiny pop-out and dock arrow.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v104/Nook-for-Windows-v104.zip",
-  "sha256": "9c6838977e931191d3379454f432861bc72725e0f7fce24108427321319556c3"
+  "version": 105,
+  "notes": "Restores the previous in-Nook Netflix player without the pop-out arrow. Nintendo 3DS is unchanged.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v105/Nook-for-Windows-v105.zip",
+  "sha256": "19756010a40871d36f3a790bb5e91771ee0f36fe8ae3bc59c5df4149f01fbb3e"
 }
