@@ -1,6 +1,6 @@
 {
-  "version": 99,
-  "notes": "One backup, always: a new pet keeps a single backup file now, and old dated ones get swept up.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v99/Nook-for-Windows-v99.zip",
-  "sha256": "003fdeb6250425d593a89afbbdf84d849537ac5df45dbf825d004e467a29de1a"
+  "version": 100,
+  "notes": "A slimmer pet tab, matching depth on the black Nook, read dots that clear when clicked, clearer Gemini errors and plain-chat fallback, and new pet moods and milestones. Choose your future species, hatch as a Slime, and grow into your pick. The T-Rex keeps its full-body look.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v100/Nook-for-Windows-v100.zip",
+  "sha256": "13d3b56bac8d57ea2f27078208ee5f5dee00b37ba71a2897213c36340b65e25f"
 }
