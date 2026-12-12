@@ -1,6 +1,6 @@
 {
-  "version": 105,
-  "notes": "Restores the previous in-Nook Netflix player without the pop-out arrow. Nintendo 3DS is unchanged.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v105/Nook-for-Windows-v105.zip",
-  "sha256": "19756010a40871d36f3a790bb5e91771ee0f36fe8ae3bc59c5df4149f01fbb3e"
+  "version": 107,
+  "notes": "Adds a Pet care key in Settings > Game and fixes missing pet navigation beeps. Food rules are unchanged.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v107/Nook-for-Windows-v107.zip",
+  "sha256": "da619403c3df18f34bfceb743a55e82e76f4034f73787d97fc54a9a60170a180"
 }
