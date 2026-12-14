@@ -1,6 +1,6 @@
 {
-  "version": 107,
-  "notes": "Adds a Pet care key in Settings > Game and fixes missing pet navigation beeps. Food rules are unchanged.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v107/Nook-for-Windows-v107.zip",
-  "sha256": "da619403c3df18f34bfceb743a55e82e76f4034f73787d97fc54a9a60170a180"
+  "version": 108,
+  "notes": "Pet notifications now show the full message, and pet sound heals itself after a restart. Food rules are unchanged.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v108/Nook-for-Windows-v108.zip",
+  "sha256": "ca639dd07e2cbd97368812249ef9ca0793f8f0b464ebc3edbc221f16f7e3831d"
 }
