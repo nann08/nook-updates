@@ -1,6 +1,6 @@
 {
-  "version": 108,
-  "notes": "Pet notifications now show the full message, and pet sound heals itself after a restart. Food rules are unchanged.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v108/Nook-for-Windows-v108.zip",
-  "sha256": "ca639dd07e2cbd97368812249ef9ca0793f8f0b464ebc3edbc221f16f7e3831d"
+  "version": 109,
+  "notes": "One spring drives every animation; the close mirrors the open and reversals ease instead of snapping. Start! is back, and the R.I.P. screen remembers the cause of death.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v109/Nook-for-Windows-v109.zip",
+  "sha256": "eef620dd1a03c25c338a624cb4a6e9e5deae96a0d14b047bc8539c508dadae80"
 }
