@@ -1,6 +1,6 @@
 {
-  "version": 109,
-  "notes": "One spring drives every animation; the close mirrors the open and reversals ease instead of snapping. Start! is back, and the R.I.P. screen remembers the cause of death.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v109/Nook-for-Windows-v109.zip",
-  "sha256": "eef620dd1a03c25c338a624cb4a6e9e5deae96a0d14b047bc8539c508dadae80"
+  "version": 110,
+  "notes": "The Nook contents now scale a little and fade as the glass opens and retracts. Red glass has a softer tinted highlight instead of a white band.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v110/Nook-for-Windows-v110.zip",
+  "sha256": "126f7d1897011f0c4d69065f255eabfedeea8a850a120d9de1d6f741374644fc"
 }
