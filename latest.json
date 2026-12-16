@@ -1,6 +1,6 @@
 {
-  "version": 115,
-  "notes": "The animals visiting in cutscenes now rotate: every scene picks a fresh pair from the other grown pets, and your own pet never cameos. Egg sits the scenes out (it cannot eat or play yet). Pet Race rivals now exclude your actual pet too, not just the racer you picked.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v115/Nook-for-Windows-v115.zip",
-  "sha256": "a149f9f9ac5e4f18ca52c8a9b977f67fa012c5eef845178b23b2109af1532970"
+  "version": 116,
+  "notes": "In the Blackjack walk-in, the Bunny and Stardog now face the way they walk, the same fix the T-Rex got. Slime and Egg are front-facing, so nothing changes for them.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v116/Nook-for-Windows-v116.zip",
+  "sha256": "b1f34917afa334e18de9101fed5fb904e3e3dcefac453b2c6c1c049ec6f01219"
 }
