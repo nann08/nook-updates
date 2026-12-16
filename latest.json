@@ -1,6 +1,6 @@
 {
-  "version": 112,
-  "notes": "Race and Blackjack now open after their cutscenes: no more flash of the racer picker or the card table before the scene plays. If a cutscene ever fails to start, the game lets go on its own after a few seconds so it can never get stuck on a blank screen.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v112/Nook-for-Windows-v112.zip",
-  "sha256": "b09bf52c0b7e0cb5b0266df27eddc195941c80122004b87fa1b738a8e844f03e"
+  "version": 113,
+  "notes": "Home has a faint shadow under every pet, and the hearth rug stays in place. In the Blackjack cutscene, the T-Rex faces the way it walks, and the furniture no longer shows through the players. The walk, seating, and deal timing are unchanged.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v113/Nook-for-Windows-v113.zip",
+  "sha256": "3783b7ea2e82a8006360bb01f88fb4359e63a1fd42a674351771cf2a109bcd31"
 }
