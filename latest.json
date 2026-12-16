@@ -1,6 +1,6 @@
 {
   "version": 111,
-  "notes": "Home is now the Lost & Found room: a big window with hills and sunshine that turns into a crescent moon in the evening, a fireplace with a candle and picture frame on the mantel, the bookcase, and a floor line that gives the room depth. On the R.I.P. screen everything stays put: the words get their own clear space and sit in front of the fireplace.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v111/Nook-for-Windows-v111.zip",
-  "sha256": "85c2b3e33a005d331fcae2f654f1becb72c6083c4598e01cb31ec4defb205843"
+  "notes": "Race and Blackjack now open after their cutscenes: no more flash of the racer picker or the card table before the scene plays. If a cutscene ever fails to start, the game lets go on its own after a few seconds so it can never get stuck on a blank screen.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v112/Nook-for-Windows-v112.zip",
+  "sha256": "b09bf52c0b7e0cb5b0266df27eddc195941c80122004b87fa1b738a8e844f03e"
 }
