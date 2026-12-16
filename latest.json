@@ -1,6 +1,6 @@
 {
-  "version": 113,
-  "notes": "Home has a faint shadow under every pet, and the hearth rug stays in place. In the Blackjack cutscene, the T-Rex faces the way it walks, and the furniture no longer shows through the players. The walk, seating, and deal timing are unchanged.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v113/Nook-for-Windows-v113.zip",
-  "sha256": "3783b7ea2e82a8006360bb01f88fb4359e63a1fd42a674351771cf2a109bcd31"
+  "version": 114,
+  "notes": "Holiday touches on Home: a log now rests under the fireplace flame, and a Christmas tree stands under the bookcase with a star that twinkles between solid and outline. The petting hand sits closer to the pet, and poop waits beside the pet instead of far right.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v114/Nook-for-Windows-v114.zip",
+  "sha256": "ac6f5ee41b32c59f02a6e019d7a83162e7eb03e5a439fb27a945bcea30223fdb"
 }
