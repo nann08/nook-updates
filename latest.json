@@ -1,6 +1,6 @@
 {
-  "version": 114,
-  "notes": "Holiday touches on Home: a log now rests under the fireplace flame, and a Christmas tree stands under the bookcase with a star that twinkles between solid and outline. The petting hand sits closer to the pet, and poop waits beside the pet instead of far right.",
-  "url": "https://github.com/nann08/nook-updates/releases/download/v114/Nook-for-Windows-v114.zip",
-  "sha256": "ac6f5ee41b32c59f02a6e019d7a83162e7eb03e5a439fb27a945bcea30223fdb"
+  "version": 115,
+  "notes": "The animals visiting in cutscenes now rotate: every scene picks a fresh pair from the other grown pets, and your own pet never cameos. Egg sits the scenes out (it cannot eat or play yet). Pet Race rivals now exclude your actual pet too, not just the racer you picked.",
+  "url": "https://github.com/nann08/nook-updates/releases/download/v115/Nook-for-Windows-v115.zip",
+  "sha256": "a149f9f9ac5e4f18ca52c8a9b977f67fa012c5eef845178b23b2109af1532970"
 }
